@@ -4,9 +4,13 @@
   "description": "人生影像 - 让每段岁月都闪耀光芒",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+<<<<<<< Current (Your changes)
+    "dev": "next dev -p 5000",
+=======
+    "dev": "next dev -p 6001",
+>>>>>>> Incoming (Background Agent changes)
     "build": "next build",
-    "start": "next start",
+    "start": "next start -p 5000",
     "lint": "next lint"
   },
   "dependencies": {

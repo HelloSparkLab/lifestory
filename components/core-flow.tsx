@@ -232,11 +232,6 @@ export function CoreFlow({ onComplete }: CoreFlowProps) {
       {/* ==================== 1. 落地页 ==================== */}
       {currentStep === "landing" && (
         <div className="min-h-screen flex flex-col animate-fade-in">
-          {/* 顶部导航 */}
-          <div className="flex items-center justify-between p-4">
-            <span className="text-gray-500 text-sm">礼物介绍</span>
-          </div>
-
           {/* 背景图片 */}
           <div className="flex-1 relative">
             <div 

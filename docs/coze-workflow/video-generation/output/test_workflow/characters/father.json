@@ -1,0 +1,17 @@
+{
+  "character_id": "father",
+  "name": "于永乐",
+  "age": 58,
+  "gender": "male",
+  "face_description": "中国中年男性，头发花白",
+  "body_description": "",
+  "hair_description": "",
+  "age_variations": {},
+  "clothing_styles": {},
+  "reference_image_path": "",
+  "reference_image_url": "",
+  "consistency_seed": 720477126,
+  "style_reference": "",
+  "created_at": "2025-12-29T01:41:28.944311",
+  "updated_at": "2025-12-29T01:41:28.944313"
+}

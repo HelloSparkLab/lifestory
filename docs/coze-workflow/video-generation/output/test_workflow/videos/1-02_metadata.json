@@ -1,0 +1,9 @@
+{
+  "shot_id": "1-02",
+  "video_url": "mock://video/1-02_duration_5s.mp4",
+  "image_url": "https://via.placeholder.com/1920x1080/4A90A4/ffffff?text=Shot+1-02",
+  "video_prompt": "室内固定镜头，煤油灯火焰轻轻摇曳",
+  "duration": 5,
+  "model": "mock",
+  "generated_at": "2025-12-29T01:41:32.289943"
+}

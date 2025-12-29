@@ -1,0 +1,9 @@
+{
+  "shot_id": "7-04",
+  "video_url": "mock://video/7-04_duration_5s.mp4",
+  "image_url": "https://via.placeholder.com/1920x1080/7BA47B/ffffff?text=Shot+7-04",
+  "video_prompt": "镜头缓缓推进，展现时代氛围",
+  "duration": 5,
+  "model": "mock",
+  "generated_at": "2025-12-29T01:50:36.614150"
+}

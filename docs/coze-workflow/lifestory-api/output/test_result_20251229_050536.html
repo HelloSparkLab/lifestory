@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>于永乐自传 - 于永乐的人生故事</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;500;600;700&family=Ma+Shan+Zheng&display=swap" rel="stylesheet">
+    <style>
+        /* =========================================
+           CSS 变量
+           ========================================= */
+        :root {
+            --page-width: 800px;
+            --page-min-height: 100vh;
+            
+            /* 米色纸张主题 */
+            --bg-color: #f5f0e6;
+            --page-color: #fdfbf7;
+            --text-color: #2c2c2c;
+            --text-light: #666666;
+            --text-muted: #999999;
+            --accent-color: #8b4513;
+            --accent-light: #a0522d;
+            --border-color: #e0d5c5;
+            --shadow-color: rgba(0,0,0,0.1);
+            
+            --font-title: 'Ma Shan Zheng', 'Noto Serif SC', serif;
+            --font-body: 'Noto Serif SC', 'SimSun', 'STSong', serif;
+            --font-size: 18px;
+            --line-height: 2;
+        }
+        
+        [data-theme="dark"] {
+            --bg-color: #1a1a1a;
+            --page-color: #252525;
+            --text-color: #e0e0e0;
+            --text-light: #b0b0b0;
+            --text-muted: #808080;
+            --accent-color: #d4a574;
+            --accent-light: #e8c49a;
+            --border-color: #404040;
+            --shadow-color: rgba(0,0,0,0.5);
+        }
+        
+        /* =========================================
+           基础样式
+           ========================================= */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            font-size: var(--font-size);
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: var(--font-body);
+            background: var(--bg-color);
+            color: var(--text-color);
+            line-height: var(--line-height);
+            min-height: 100vh;
+        }
+        
+        /* =========================================
+           封面
+           ========================================= */
+        .cover {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(180deg, #2c1810 0%, #1a0f0a 100%);
+            position: relative;
+            overflow: hidden;
+            padding: 40px;
+        }
+        
+        .cover::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: 
+                radial-gradient(ellipse at 30% 20%, rgba(139,69,19,0.3) 0%, transparent 50%),
+                radial-gradient(ellipse at 70% 80%, rgba(139,69,19,0.2) 0%, transparent 50%);
+        }
+        
+        .cover-content {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            max-width: 600px;
+        }
+        
+        .cover-badge {
+            display: inline-block;
+            padding: 8px 24px;
+            border: 2px solid #d4a574;
+            color: #d4a574;
+            font-size: 0.9rem;
+            letter-spacing: 0.3em;
+            margin-bottom: 40px;
+        }
+        
+        .cover-title {
+            font-family: var(--font-title);
+            font-size: 4.5rem;
+            color: #d4a574;
+            text-shadow: 0 4px 20px rgba(0,0,0,0.5);
+            margin-bottom: 20px;
+            letter-spacing: 0.1em;
+        }
+        
+        .cover-subtitle {
+            font-size: 1.4rem;
+            color: #b89a78;
+            font-weight: 300;
+            margin-bottom: 60px;
+            letter-spacing: 0.1em;
+        }
+        
+        .cover-author {
+            display: inline-flex;
+            align-items: center;
+            gap: 16px;
+            padding: 16px 40px;
+            background: rgba(212,165,116,0.1);
+            border: 1px solid rgba(212,165,116,0.3);
+            border-radius: 50px;
+        }
+        
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #d4a574, #8b4513);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: #fff;
+        }
+        
+        .author-name {
+            font-size: 1.3rem;
+            color: #d4a574;
+        }
+        
+        .cover-stats {
+            margin-top: 80px;
+            display: flex;
+            justify-content: center;
+            gap: 80px;
+        }
+        
+        .cover-stat {
+            text-align: center;
+        }
+        
+        .stat-num {
+            font-family: var(--font-title);
+            font-size: 3rem;
+            color: #d4a574;
+        }
+        
+        .stat-label {
+            font-size: 0.9rem;
+            color: #8b7355;
+            letter-spacing: 0.2em;
+        }
+        
+        .scroll-hint {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: #8b7355;
+            font-size: 0.9rem;
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateX(-50%) translateY(0); }
+            50% { transform: translateX(-50%) translateY(-10px); }
+        }
+        
+        /* =========================================
+           导航栏
+           ========================================= */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 56px;
+            background: rgba(252,248,240,0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 24px;
+            z-index: 1000;
+            transform: translateY(-100%);
+            transition: transform 0.3s ease;
+        }
+        
+        [data-theme="dark"] .navbar {
+            background: rgba(26,26,26,0.95);
+        }
+        
+        .navbar.visible {
+            transform: translateY(0);
+        }
+        
+        .nav-title {
+            font-size: 1rem;
+            color: var(--accent-color);
+            font-weight: 500;
+        }
+        
+        .nav-actions {
+            display: flex;
+            gap: 12px;
+        }
+        
+        .nav-btn {
+            padding: 8px 16px;
+            background: transparent;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            color: var(--text-light);
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: all 0.2s;
+        }
+        
+        .nav-btn:hover {
+            background: var(--accent-color);
+            color: #fff;
+            border-color: var(--accent-color);
+        }
+        
+        /* =========================================
+           阅读进度条
+           ========================================= */
+        .progress {
+            position: fixed;
+            top: 56px;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: var(--border-color);
+            z-index: 999;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        
+        .progress.visible {
+            opacity: 1;
+        }
+        
+        .progress-bar {
+            height: 100%;
+            background: linear-gradient(90deg, var(--accent-color), var(--accent-light));
+            width: 0%;
+            transition: width 0.1s;
+        }
+        
+        /* =========================================
+           目录页
+           ========================================= */
+        .toc-page {
+            min-height: 100vh;
+            background: var(--page-color);
+            padding: 80px 40px;
+        }
+        
+        .toc-container {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .toc-title {
+            font-family: var(--font-title);
+            font-size: 3rem;
+            color: var(--accent-color);
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .toc-list {
+            list-style: none;
+        }
+        
+        .toc-chapter {
+            margin-bottom: 32px;
+        }
+        
+        .toc-chapter-link {
+            display: flex;
+            align-items: center;
+            padding: 20px 24px;
+            background: var(--bg-color);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            text-decoration: none;
+            color: var(--text-color);
+            transition: all 0.3s;
+        }
+        
+        .toc-chapter-link:hover {
+            border-color: var(--accent-color);
+            transform: translateX(8px);
+            box-shadow: 0 4px 16px var(--shadow-color);
+        }
+        
+        .toc-num {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, var(--accent-color), var(--accent-light));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-right: 20px;
+        }
+        
+        .toc-info {
+            flex: 1;
+        }
+        
+        .toc-name {
+            font-size: 1.2rem;
+            font-weight: 500;
+            margin-bottom: 4px;
+        }
+        
+        .toc-meta {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+        
+        /* =========================================
+           书本页面样式
+           ========================================= */
+        .book-container {
+            background: var(--bg-color);
+            padding: 20px 0;
+        }
+        
+        .book-page {
+            max-width: var(--page-width);
+            margin: 40px auto;
+            background: var(--page-color);
+            box-shadow: 
+                0 1px 3px var(--shadow-color),
+                0 8px 24px var(--shadow-color),
+                -2px 0 8px rgba(0,0,0,0.05);
+            border-radius: 4px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .book-page::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            width: 40px;
+            background: linear-gradient(90deg, rgba(0,0,0,0.05), transparent);
+        }
+        
+        /* 章节头部 */
+        .chapter-header {
+            padding: 80px 60px;
+            text-align: center;
+            border-bottom: 1px solid var(--border-color);
+            background: linear-gradient(180deg, var(--bg-color), var(--page-color));
+        }
+        
+        .chapter-label {
+            display: inline-block;
+            padding: 8px 20px;
+            border: 1px solid var(--accent-color);
+            color: var(--accent-color);
+            font-size: 0.9rem;
+            letter-spacing: 0.2em;
+            margin-bottom: 24px;
+        }
+        
+        .chapter-title {
+            font-family: var(--font-title);
+            font-size: 2.8rem;
+            color: var(--text-color);
+            margin-bottom: 16px;
+        }
+        
+        .chapter-time {
+            font-size: 1rem;
+            color: var(--text-muted);
+        }
+        
+        /* 小节样式 */
+        .section {
+            padding: 60px;
+        }
+        
+        .section + .section {
+            border-top: 1px dashed var(--border-color);
+        }
+        
+        .section-title {
+            font-size: 1.6rem;
+            color: var(--accent-color);
+            margin-bottom: 40px;
+            padding-bottom: 16px;
+            border-bottom: 2px solid var(--border-color);
+            font-weight: 500;
+        }
+        
+        .section-content {
+            text-align: justify;
+        }
+        
+        .section-content p {
+            text-indent: 2em;
+            margin-bottom: 1.5em;
+        }
+        
+        .section-content p:last-child {
+            margin-bottom: 0;
+        }
+        
+        /* 对话样式 */
+        .dialogue {
+            text-indent: 0 !important;
+            padding: 16px 24px;
+            margin: 24px 0;
+            background: rgba(139,69,19,0.05);
+            border-left: 4px solid var(--accent-color);
+            border-radius: 0 8px 8px 0;
+        }
+        
+        /* 场景分隔 */
+        .scene-break {
+            text-align: center;
+            margin: 48px 0;
+            color: var(--accent-color);
+            font-size: 1.5rem;
+            letter-spacing: 1em;
+        }
+        
+        /* 小节页脚 */
+        .section-footer {
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px dashed var(--border-color);
+            text-align: right;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        
+        /* =========================================
+           页脚
+           ========================================= */
+        .book-footer {
+            background: linear-gradient(180deg, var(--bg-color), #2c1810);
+            padding: 80px 40px;
+            text-align: center;
+        }
+        
+        .footer-title {
+            font-family: var(--font-title);
+            font-size: 2rem;
+            color: #d4a574;
+            margin-bottom: 16px;
+        }
+        
+        .footer-meta {
+            color: #8b7355;
+            font-size: 0.95rem;
+        }
+        
+        /* =========================================
+           返回顶部
+           ========================================= */
+        .back-top {
+            position: fixed;
+            bottom: 32px;
+            right: 32px;
+            width: 50px;
+            height: 50px;
+            background: var(--accent-color);
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 1.5rem;
+            box-shadow: 0 4px 12px var(--shadow-color);
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s;
+            z-index: 999;
+        }
+        
+        .back-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .back-top:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 24px rgba(139,69,19,0.4);
+        }
+        
+        /* =========================================
+           上下文摘要面板
+           ========================================= */
+        .context-panel {
+            position: fixed;
+            top: 80px;
+            right: 20px;
+            width: 300px;
+            max-height: calc(100vh - 120px);
+            background: var(--page-color);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            box-shadow: 0 8px 32px var(--shadow-color);
+            z-index: 998;
+            display: none;
+            overflow: hidden;
+        }
+        
+        .context-panel.visible {
+            display: block;
+        }
+        
+        .context-header {
+            padding: 16px 20px;
+            background: var(--bg-color);
+            border-bottom: 1px solid var(--border-color);
+            font-weight: 500;
+            color: var(--accent-color);
+        }
+        
+        .context-body {
+            padding: 20px;
+            overflow-y: auto;
+            max-height: calc(100vh - 200px);
+            font-size: 0.9rem;
+            line-height: 1.8;
+        }
+        
+        .context-item {
+            margin-bottom: 16px;
+            padding-bottom: 16px;
+            border-bottom: 1px dashed var(--border-color);
+        }
+        
+        .context-item:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        
+        .context-label {
+            font-weight: 500;
+            color: var(--accent-color);
+            margin-bottom: 8px;
+        }
+        
+        /* =========================================
+           响应式
+           ========================================= */
+        @media (max-width: 860px) {
+            .book-page {
+                margin: 20px 16px;
+                border-radius: 0;
+            }
+            
+            .chapter-header {
+                padding: 60px 32px;
+            }
+            
+            .chapter-title {
+                font-size: 2rem;
+            }
+            
+            .section {
+                padding: 40px 24px;
+            }
+            
+            .cover-title {
+                font-size: 3rem;
+            }
+            
+            .cover-stats {
+                flex-direction: column;
+                gap: 32px;
+            }
+            
+            .context-panel {
+                display: none !important;
+            }
+        }
+        
+        /* =========================================
+           打印样式
+           ========================================= */
+        @media print {
+            .navbar, .progress, .back-top, .scroll-hint, .context-panel {
+                display: none !important;
+            }
+            
+            .cover {
+                page-break-after: always;
+            }
+            
+            .book-page {
+                box-shadow: none;
+                page-break-inside: avoid;
+            }
+            
+            .section {
+                page-break-inside: avoid;
+            }
+        }
+        
+        /* =========================================
+           字体大小
+           ========================================= */
+        body.font-small {
+            --font-size: 16px;
+        }
+        
+        body.font-large {
+            --font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar" id="navbar">
+        <span class="nav-title">于永乐自传</span>
+        <div class="nav-actions">
+            <button class="nav-btn" onclick="scrollToToc()">📑 目录</button>
+            <button class="nav-btn" onclick="toggleContext()">📋 记录</button>
+            <button class="nav-btn" onclick="toggleFontSize()">Aa 字号</button>
+            <button class="nav-btn" onclick="toggleTheme()">🌓 主题</button>
+        </div>
+    </nav>
+    
+    <!-- 进度条 -->
+    <div class="progress" id="progress">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+    
+    <!-- 上下文记录面板 -->
+    <div class="context-panel" id="contextPanel">
+        <div class="context-header">📋 上下文记录</div>
+        <div class="context-body">
+            <div class="context-item">
+                <div class="context-label">📖 内容摘要</div>
+                <div>主人公鹤炜的人生故事，记录了从出生到成长的珍贵回忆。</div>
+            </div>
+            <div class="context-item">
+                <div class="context-label">👤 主要人物</div>
+                <div>鹤炜（主人公）、于德山（父亲）、娘（母亲）、大姐、二姐、弟弟</div>
+            </div>
+            <div class="context-item">
+                <div class="context-label">📍 主要地点</div>
+                <div>于家庄、村头老井、老槐树、生产队、县城学校</div>
+            </div>
+            <div class="context-item">
+                <div class="context-label">📅 时间线</div>
+                <div>1966年（出生）→ 童年时期 → 上学时期 → 成长历程</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 封面 -->
+    <header class="cover" id="cover">
+        <div class="cover-content">
+            <span class="cover-badge">人 · 生 · 传 · 记</span>
+            <h1 class="cover-title">于永乐自传</h1>
+            <p class="cover-subtitle">测试章节</p>
+            <div class="cover-author">
+                <div class="author-avatar">于</div>
+                <span class="author-name">于永乐</span>
+            </div>
+            <div class="cover-stats">
+                <div class="cover-stat">
+                    <div class="stat-num">1</div>
+                    <div class="stat-label">章节</div>
+                </div>
+                <div class="cover-stat">
+                    <div class="stat-num">1</div>
+                    <div class="stat-label">小节</div>
+                </div>
+                <div class="cover-stat">
+                    <div class="stat-num">0万+</div>
+                    <div class="stat-label">字数</div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-hint">↓ 向下滚动开始阅读</div>
+    </header>
+    
+    <!-- 目录 -->
+    <section class="toc-page" id="toc">
+        <div class="toc-container">
+            <h2 class="toc-title">目 录</h2>
+            <ul class="toc-list">
+        <li class="toc-chapter">
+            <a href="#chapter-1" class="toc-chapter-link">
+                <span class="toc-num">1</span>
+                <div class="toc-info">
+                    <div class="toc-name">雪夜降生</div>
+                    <div class="toc-meta">1966-1972年 · 1节</div>
+                </div>
+            </a>
+        </li>
+        </ul>
+        </div>
+    </section>
+    
+    <!-- 正文内容 -->
+    <main class="book-container">
+        
+        <article class="book-page" id="chapter-1">
+            <header class="chapter-header">
+                <span class="chapter-label">第 1 章</span>
+                <h2 class="chapter-title">雪夜降生</h2>
+                <div class="chapter-time">1966-1972年</div>
+            </header>
+            
+            <section class="section" id="section-1-1">
+                <h3 class="section-title">1. 腊月二十三的大雪</h3>
+                <div class="section-content">
+                    <p>腊月二十三的大雪</p>
+<p>腊月二十三，俺们这儿叫小年，一大清早，天就阴沉沉的。俺娘李氏坐在土坯房的炕上，肚子一阵阵地疼，她知道，这孩子怕是要来了。俺爹于德山在屋里头来回踱步，嘴里咕咕嘟嘟地念叨着：“这雪眼看着就要下，咋偏偏赶在这个时候。”</p>
+<p>俺家住在村西头，那土坯房的墙缝里，已经透进了丝丝寒意。屋外，风开始呼呼地刮起来，像是有无数只手在拉扯着窗户纸。娘疼得额头上满是汗珠，她咬着牙，强忍着没出声。爹搓了搓手，对娘说：“孩他娘，俺这就去请接生婆。”说完，爹披上那件破旧的棉袄，推开门，一股冷风“呼”地灌了进来。</p>
+<p>爹刚一出门，那雪花就像鹅毛一样纷纷扬扬地飘落下来。不一会儿，整个村子就被雪盖住了，成了一片银白的世界。村里那口老井，也很快被雪埋住了一半，井边的老槐树，树枝上挂满了雪，沉甸甸地往下垂着。</p>
+<p>爹深一脚浅一脚地在雪地里走着，雪已经没过了他的脚踝。他心里着急，步子迈得很大，可每走一步都很吃力。到了接生婆家，爹一边敲门一边喊：“王大娘，俺家孩他娘要生了，您快跟俺走一趟。”</p>
+<p>屋里传来王大娘的声音：“哟，这大雪天的，行，俺这就收拾收拾跟你去。”不一会儿，王大娘拿着接生的家什，跟着爹出了门。她裹着厚厚的围巾，在雪地里小心翼翼地走着。</p>
+<p>等爹和王大娘回到俺家时，娘已经疼得快坚持不住了。王大娘赶紧上了炕，让娘放松些。她一边忙活一边说：“孩他娘，别害怕，使劲儿，这孩子马上就出来了。”</p>
+<p>屋里的气氛紧张极了，爹在地上转来转去，时不时地往炕上瞅一眼。雪花不停地拍打着窗户，发出“沙沙”的声响。娘咬着牙，双手紧紧地抓着被子，豆大的汗珠从她的脸上滚落下来。</p>
+<p>“使劲儿，再使劲儿！”王大娘大声地喊着。娘用尽了全身的力气，终于，在一阵响亮的哭声中，俺来到了这个世界。王大娘笑着说：“是个小子，这孩子嗓门儿挺大，以后肯定有出息。”</p>
+<p>爹听到这话，脸上露出了笑容，他赶紧凑到炕边，看着俺，眼里满是欢喜。他搓了搓冻得通红的手，说：“好，好啊，俺于德山有儿子了。”</p>
+<p>娘虽然疲惫不堪，但脸上也洋溢着幸福的笑容。她看着俺，轻声说：“孩子，以后可要好好的。”</p>
+<p>俺躺在娘的怀里，听着外面的风声和雪花飘落的声音，渐渐安静了下来。屋里的炭火还在烧着，暖烘烘的。王大娘收拾好东西，对爹说：“孩子他爹，这头几天可得照顾好你媳妇和孩子，有啥事儿再找俺。”爹连忙点头说：“中，王大娘，多亏您了，等过了这阵儿，俺好好谢您。”</p>
+<p>雪还在下着，整个村子都被雪包裹得严严实实的。俺家的土坯房里，却因为俺的到来，充满了温暖和喜悦。爹把家里仅有的一点白面拿出来，给娘做了一碗面条。娘吃着面条，看着怀里的俺，眼神里满是慈爱。</p>
+<p>接下来的几天，爹一直守在俺和娘身边。他每天都会把屋里的炭火生得旺旺的，不让一丝寒意进来。他还会到院子里扫雪，把雪堆在一边，像是给俺堆了一个白色的小堡垒。</p>
+<p>村里的人知道俺家添了个小子，都纷纷上门来贺喜。隔壁的张婶提着几个鸡蛋，笑着说：“于大哥，恭喜啊，这小子长得真俊。”爹乐呵呵地接过鸡蛋说：“谢谢张婶，您这太客气了。”</p>
+<p>日子一天天过去，俺在娘的怀里渐渐长大。俺听着娘的心跳声，闻着她身上那熟悉的味道，觉得特别得劲。有时候，俺饿了就哇哇大哭，娘就赶紧解开衣襟，喂俺吃奶。俺吃得饱饱的，就会满足地睡着。</p>
+<p>爹每天都会去田里转转，虽然雪还没化，但他心里已经在盘算着开春的事儿了。他看着那一片雪白的田野，想着等天气暖和了，就可以播种了，到时候又会有个好收成。</p>
+<p>俺渐渐能看清周围的东西了，看着屋里那昏黄的灯光，看着爹和娘的笑脸，俺觉得这就是俺的整个世界。有时候，爹会把俺抱在怀里，用他那粗糙的脸蹭蹭俺的脸，痒痒的，俺就咯咯地笑。</p>
+<p>娘会给俺做小衣服，她坐在炕头，一针一线地缝着。她的手很巧，做出来的小衣服又合身又好看。俺穿着娘做的小衣服，感觉特别暖和。</p>
+<p>到了俺半岁的时候，雪已经化得差不多了。村里的老井又露出了井口，井边的老槐树也开始冒出了新芽。俺坐在院子里的小摇篮里，看着爹在田里劳作，看着娘在屋里忙这忙那。阳光照在身上，暖烘烘的，俺觉得生活真是不赖。</p>
+<p>有一天，村里的几个小伙伴来找俺玩儿。他们看着俺，觉得新鲜极了，都伸手来摸俺的脸。俺也不害怕，还对着他们笑。从那以后，俺就有了自己的小伙伴，俺们一起在村里的空地上玩耍，一起在老槐树下乘凉。</p>
+<p>夏天到了，老槐树的枝叶变得非常茂密，像是一把巨大的绿伞。俺和小伙伴们经常在树下捉迷藏、逮蚂蚱。有一次，俺不小心摔倒了，膝盖擦破了皮，疼得俺哇哇大哭。娘听到哭声，赶紧跑过来，把俺抱在怀里，轻轻地吹着俺的伤口，还说：“乖孩子，不哭不哭，娘给你吹吹就不疼了。”</p>
+<p>俺在爹娘的呵护下，在小伙伴们的陪伴下，一天天地长大。俺还记得那年冬天的那场大雪，那是俺来到这个世界的见证。俺也记得爹娘对俺的爱，那是俺一生都不会忘记的温暖。</p>
+<p>那天晚上，俺躺在娘的怀里，听着窗外的虫鸣声，慢慢地睡着了。梦里，俺又回到了腊月二十三的那个雪夜，看到爹在雪地里艰难地走着，看到王大娘在炕上忙碌的身影，看到自己呱呱坠地的那一刻……</p>
+                </div>
+            </section>
+            
+        </article>
+        
+    </main>
+    
+    <!-- 页脚 -->
+    <footer class="book-footer">
+        <h3 class="footer-title">于永乐的人生故事</h3>
+        <p class="footer-meta">AI 智能生成 · 2025年12月29日</p>
+    </footer>
+    
+    <!-- 返回顶部 -->
+    <a href="#cover" class="back-top" id="backTop">↑</a>
+    
+    <script>
+        // 导航栏显示控制
+        const navbar = document.getElementById('navbar');
+        const progress = document.getElementById('progress');
+        const progressBar = document.getElementById('progressBar');
+        const backTop = document.getElementById('backTop');
+        
+        window.addEventListener('scroll', () => {
+            const scrollY = window.pageYOffset;
+            const docHeight = document.body.scrollHeight - window.innerHeight;
+            const percent = (scrollY / docHeight) * 100;
+            
+            // 导航栏
+            if (scrollY > 400) {
+                navbar.classList.add('visible');
+                progress.classList.add('visible');
+            } else {
+                navbar.classList.remove('visible');
+                progress.classList.remove('visible');
+            }
+            
+            // 进度
+            progressBar.style.width = percent + '%';
+            
+            // 返回顶部
+            if (scrollY > 600) {
+                backTop.classList.add('visible');
+            } else {
+                backTop.classList.remove('visible');
+            }
+        });
+        
+        // 滚动到目录
+        function scrollToToc() {
+            document.getElementById('toc').scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        // 上下文面板
+        function toggleContext() {
+            const panel = document.getElementById('contextPanel');
+            panel.classList.toggle('visible');
+        }
+        
+        // 字体大小
+        let fontState = 0;
+        function toggleFontSize() {
+            document.body.classList.remove('font-small', 'font-large');
+            fontState = (fontState + 1) % 3;
+            if (fontState === 1) document.body.classList.add('font-large');
+            if (fontState === 2) document.body.classList.add('font-small');
+        }
+        
+        // 主题切换
+        function toggleTheme() {
+            const html = document.documentElement;
+            const current = html.getAttribute('data-theme');
+            html.setAttribute('data-theme', current === 'dark' ? 'light' : 'dark');
+        }
+    </script>
+</body>
+</html>

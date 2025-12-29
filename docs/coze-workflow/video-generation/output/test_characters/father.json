@@ -1,0 +1,24 @@
+{
+  "character_id": "father",
+  "name": "于永乐",
+  "age": 58,
+  "gender": "male",
+  "face_description": "中国北方中年男性，面容敦厚",
+  "body_description": "",
+  "hair_description": "",
+  "age_variations": {
+    "childhood": "圆脸大眼的小男孩",
+    "young_adult": "年轻男子，面容英俊",
+    "elderly": "头发花白，面容慈祥"
+  },
+  "clothing_styles": {
+    "1960s": "蓝色中山装",
+    "1980s": "工装服"
+  },
+  "reference_image_path": "",
+  "reference_image_url": "",
+  "consistency_seed": 720477126,
+  "style_reference": "",
+  "created_at": "2025-12-29T01:41:27.700441",
+  "updated_at": "2025-12-29T01:41:27.700442"
+}

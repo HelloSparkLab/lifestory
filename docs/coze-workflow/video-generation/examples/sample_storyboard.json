@@ -1,0 +1,265 @@
+{
+  "video_info": {
+    "title": "我们的来时路",
+    "subtitle": "于永乐与王红云的半生记忆",
+    "total_duration": 180,
+    "total_chapters": 8,
+    "total_shots": 28,
+    "style": "温情纪录片，央视风格"
+  },
+  "shots": [
+    {
+      "chapter_id": 1,
+      "chapter_name": "两个村庄",
+      "shot_id": "1-01",
+      "duration": 5,
+      "image_prompt": "1966年中国山东农村冬季全景，大雪覆盖的村庄，低矮的土坯房错落分布，炊烟袅袅升起，灰蒙蒙的天空，写实纪录片风格，电影质感，柔和的冷色调，cinematic, documentary style, aerial view",
+      "video_prompt": "航拍镜头缓缓下降，从天空俯瞰一个被大雪覆盖的北方小村庄，炊烟从各家屋顶升起，镜头缓慢推进，雪花轻轻飘落",
+      "narration": "一九六六年的冬天，山东大地下了一场大雪。"
+    },
+    {
+      "chapter_id": 1,
+      "chapter_name": "两个村庄",
+      "shot_id": "1-02",
+      "duration": 5,
+      "image_prompt": "1960年代中国农村土坯房室内，昏暗的煤油灯光，火炕上躺着一个刚出生的婴儿被红色襁褓包裹，旁边是疲惫但幸福的年轻母亲，木质家具，简陋但温馨，暖黄色调，纪录片风格，cinematic, warm tones, indoor lighting",
+      "video_prompt": "室内固定镜头，煤油灯火焰轻轻摇曳，光影在土墙上晃动，母亲低头看着怀中的婴儿，嘴角带着微笑",
+      "narration": "在章丘于家庄，一个男孩来到了这个世界。他叫于永乐。"
+    },
+    {
+      "chapter_id": 1,
+      "chapter_name": "两个村庄",
+      "shot_id": "1-03",
+      "duration": 10,
+      "image_prompt": "1960年代中国农村木匠家庭室内，木工工具整齐摆放，刨花散落在地上，一个女婴躺在木质摇篮里，温暖的木质色调，自然光从窗户透进来，纪录片风格，cinematic, natural lighting, warm wood tones",
+      "video_prompt": "镜头从木匠父亲做活的侧影开始，刨子划过木板发出声响，缓缓推近到摇篮里的女婴，婴儿睁开眼睛，镜头定格",
+      "narration": "几乎同一时间，在隔壁县的王家屯，木匠家里也添了一个女儿。她叫王红云。二十年后，他们的命运将交织在一起。"
+    },
+    {
+      "chapter_id": 2,
+      "chapter_name": "求学路",
+      "shot_id": "2-01",
+      "duration": 5,
+      "image_prompt": "1970年代中国北方农村冬季清晨，一个穿着补丁棉袄的少年背着蓝色布书包，走在积雪的山路上，远处是低矮的房屋，天空灰蒙蒙的，写实纪录片风格，冷色调，cinematic, documentary, winter morning",
+      "video_prompt": "跟拍镜头，少年在雪地里艰难前行，脚步踩在雪上发出嘎吱声，呼出的白气清晰可见，镜头从侧后方跟随",
+      "narration": "那时候上学，要走七八里山路。冬天的早晨，天还没亮就得出发。"
+    },
+    {
+      "chapter_id": 2,
+      "chapter_name": "求学路",
+      "shot_id": "2-02",
+      "duration": 10,
+      "image_prompt": "1970年代中国农村简陋教室，破旧的木质课桌椅，窗户糊着报纸，一群穿着朴素的学生认真听课，黑板上写着粉笔字，一个女学生眼神专注，暖黄色调，纪录片风格，cinematic, indoor classroom",
+      "video_prompt": "镜头从教室门口开始，缓慢推进到一个认真听课的女学生脸上，她的眼睛明亮专注，用铅笔在本子上记笔记",
+      "narration": "红云学习特别好，五年级那年，语文考了全乡第一。老师奖励她一本新华字典，她用牛皮纸包着，宝贝了一辈子。"
+    },
+    {
+      "chapter_id": 2,
+      "chapter_name": "求学路",
+      "shot_id": "2-03",
+      "duration": 5,
+      "image_prompt": "1970年代末中国农村，一个少年站在田埂上，望着远方的天际线，夕阳西下，金色的光芒洒在麦田上，少年的背影孤独而坚定，纪录片风格，cinematic, golden hour, silhouette",
+      "video_prompt": "镜头从少年紧握的拳头特写开始，缓缓拉远，露出他站在麦田边的全身轮廓，夕阳在他身后缓缓落下",
+      "narration": "永乐没能继续念书。他把读书的机会，让给了弟弟。"
+    },
+    {
+      "chapter_id": 3,
+      "chapter_name": "进厂时代",
+      "shot_id": "3-01",
+      "duration": 5,
+      "image_prompt": "1984年中国工厂大门，红砖围墙，巨大的工厂名牌匾，年轻工人们骑着自行车鱼贯而入，早晨的阳光，充满希望的氛围，纪录片风格，vintage color grading, morning light",
+      "video_prompt": "固定镜头拍摄工厂大门，工人们骑着自行车从镜头前经过，车铃声此起彼伏，有人互相打招呼",
+      "narration": "一九八四年，永乐十八岁。他考进了县里的化肥厂。"
+    },
+    {
+      "chapter_id": 3,
+      "chapter_name": "进厂时代",
+      "shot_id": "3-02",
+      "duration": 10,
+      "image_prompt": "1980年代中国工厂车间，年轻工人正在搬运化肥袋，汗水浸透了工作服，肩膀上扛着沉重的麻袋，工业厂房背景，纪录片风格，写实色调，cinematic, industrial setting",
+      "video_prompt": "镜头跟随一个年轻工人搬运化肥袋的过程，他弯腰扛起麻袋，踩着沉重的步伐走向货车，汗珠从额头滴落",
+      "narration": "一袋化肥五十斤，一天要扛几百袋。肩膀磨破了皮，但他从不叫苦。因为这是他人生第一份正式工作。"
+    },
+    {
+      "chapter_id": 3,
+      "chapter_name": "进厂时代",
+      "shot_id": "3-03",
+      "duration": 5,
+      "image_prompt": "1980年代中国纺织厂车间，整齐的纺织机器轰鸣运转，年轻的女工穿着工作服认真操作机器，阳光从高窗透入，纪录片风格，明亮的色调，cinematic, factory interior",
+      "video_prompt": "镜头缓慢横移，展示纺织厂车间的场景，一个年轻女工专注地看着纺织机，手指灵活地操作",
+      "narration": "与此同时，红云也进了纺织厂。一个月二十多块钱工资，她觉得自己可有出息了。"
+    },
+    {
+      "chapter_id": 4,
+      "chapter_name": "遇见你",
+      "shot_id": "4-01",
+      "duration": 5,
+      "image_prompt": "1986年中国工厂联谊晚会，简陋的礼堂，彩色灯泡装饰，舞台上有一个年轻女子正在唱歌，穿着红色毛衣扎着两个辫子，台下坐满了年轻工人，80年代复古氛围，cinematic, vintage, stage lighting",
+      "video_prompt": "镜头从礼堂全景开始，缓慢推近到舞台上唱歌的女子，她扎着两个辫子，穿着红毛衣，面带微笑",
+      "narration": "那年厂里联谊会，她在台上唱《年轻的朋友来相会》。"
+    },
+    {
+      "chapter_id": 4,
+      "chapter_name": "遇见你",
+      "shot_id": "4-02",
+      "duration": 5,
+      "image_prompt": "1986年中国工厂联谊晚会观众席，一个年轻男子坐在人群中，眼神专注地看着舞台方向，脸上带着痴迷的表情，周围是其他年轻工人，暖黄色灯光，纪录片风格，cinematic, warm lighting, crowd scene",
+      "video_prompt": "镜头固定在年轻男子脸上，他的眼睛一直追随着舞台上的身影，周围的人在聊天，但他完全沉浸在自己的世界里",
+      "narration": "他在台下看得眼都直了。"
+    },
+    {
+      "chapter_id": 4,
+      "chapter_name": "遇见你",
+      "shot_id": "4-03",
+      "duration": 10,
+      "image_prompt": "1986年中国工厂门口傍晚，一个年轻男子骑着凤凰牌自行车在等待，穿着蓝色工装，远处是下班的工人们，夕阳西下，金色的光芒，浪漫氛围，cinematic, golden hour, romantic",
+      "video_prompt": "镜头从远处工厂大门开始，缓慢推近到等待的年轻男子，他不时抬头张望，终于看到她从人群中走出来，他的脸上露出笑容",
+      "narration": "后来他天天骑自行车去厂门口等她下班。骑了半年，她才答应跟他处对象。"
+    },
+    {
+      "chapter_id": 4,
+      "chapter_name": "遇见你",
+      "shot_id": "4-04",
+      "duration": 5,
+      "image_prompt": "1980年代中国农村土路，年轻男女骑着自行车并排前行，夕阳洒在他们身上，女子坐在后座，双手环抱男子的腰，幸福的笑容，浪漫温馨，cinematic, golden light, couple on bicycle",
+      "video_prompt": "跟拍镜头，年轻情侣骑着自行车在乡间小路上前行，女子坐在后座笑着，路边的杨树在风中沙沙作响",
+      "narration": "那时候的爱情，就是一辆自行车，和走不完的路。"
+    },
+    {
+      "chapter_id": 5,
+      "chapter_name": "成家",
+      "shot_id": "5-01",
+      "duration": 5,
+      "image_prompt": "1989年中国农村婚礼，新郎骑着永久牌自行车，后座是穿着红色嫁衣的新娘，小雨淅沥，路面泥泞，但两人脸上洋溢着幸福，80年代婚礼氛围，cinematic, rainy, wedding",
+      "video_prompt": "镜头跟随自行车在雨中前行，雨滴落在新娘的红盖头上，新郎专注地蹬着车，偶尔回头看一眼身后的新娘",
+      "narration": "结婚那天下着小雨。他骑着借来的永久牌自行车去接她。"
+    },
+    {
+      "chapter_id": 5,
+      "chapter_name": "成家",
+      "shot_id": "5-02",
+      "duration": 10,
+      "image_prompt": "1989年中国工厂职工宿舍小房间，十二平米，简陋但温馨，一张木床贴着大红喜字，新婚夫妻相对而坐，窗外是雨景，室内温暖的灯光，纪录片风格，cinematic, intimate, newlywed room",
+      "video_prompt": "镜头从窗外雨景开始，缓慢推进到室内，新婚夫妻坐在床边，女子低着头害羞地笑，男子紧紧握着她的手",
+      "narration": "新房就是厂里分的一间十二平米的小屋。床是借的，被子是她妈给做的。虽然简陋，但那是他们自己的家。"
+    },
+    {
+      "chapter_id": 5,
+      "chapter_name": "成家",
+      "shot_id": "5-03",
+      "duration": 5,
+      "image_prompt": "1990年代初中国普通家庭，年轻的母亲抱着婴儿，父亲在旁边逗孩子笑，简朴的家居环境，温馨的家庭氛围，自然光线，纪录片风格，cinematic, family moment, natural lighting",
+      "video_prompt": "固定镜头，年轻的父母围着婴儿，孩子发出咯咯笑声，父亲做着滑稽的表情，母亲幸福地看着他们",
+      "narration": "孩子出生那天，他在产房外面走来走去，听到哭声的那一刻，眼泪就下来了。"
+    },
+    {
+      "chapter_id": 6,
+      "chapter_name": "风雨同舟",
+      "shot_id": "6-01",
+      "duration": 5,
+      "image_prompt": "1997年中国下岗潮，废弃的工厂大门紧锁，锈迹斑斑的铁门，枯黄的树叶飘落，灰暗的天空，萧条的氛围，纪录片风格，冷色调，cinematic, abandoned factory, somber mood",
+      "video_prompt": "镜头缓慢横移，展示紧锁的工厂大门，风吹起地上的落叶，一个中年男子独自站在门外，背影显得格外落寞",
+      "narration": "一九九七年，化肥厂效益不行了。他，下岗了。"
+    },
+    {
+      "chapter_id": 6,
+      "chapter_name": "风雨同舟",
+      "shot_id": "6-02",
+      "duration": 10,
+      "image_prompt": "1990年代末中国家庭室内夜晚，中年男子坐在床边发呆，头发已有白发，妻子在旁边默默陪伴，昏暗的灯光，沉重的氛围，纪录片风格，cinematic, low key lighting, emotional",
+      "video_prompt": "镜头从男子的侧脸开始，他的眼神空洞地望着前方，妻子轻轻握住他的手，他转过头看着妻子，两人相对无言",
+      "narration": "那时候儿子刚上小学，上有老下有小。晚上睡不着觉，头发都白了一半。"
+    },
+    {
+      "chapter_id": 6,
+      "chapter_name": "风雨同舟",
+      "shot_id": "6-03",
+      "duration": 5,
+      "image_prompt": "1990年代末中国菜市场凌晨，一个中年女子在批发蔬菜，手上有冻裂的伤口，简陋的三轮车，昏黄的路灯，寒冷的清晨，纪录片风格，cinematic, early morning market",
+      "video_prompt": "镜头跟随女子搬运蔬菜上三轮车，她呼出的白气清晰可见，双手冻得通红，但动作不停",
+      "narration": "她去菜市场摆摊卖菜，每天凌晨四点进货。手都冻裂了，但不能让孩子没饭吃。"
+    },
+    {
+      "chapter_id": 6,
+      "chapter_name": "风雨同舟",
+      "shot_id": "6-04",
+      "duration": 5,
+      "image_prompt": "1990年代末中国街边小店，简陋的五金店门面，中年男子和几个工友站在店里，脸上带着疲惫但坚定的表情，昏黄的灯光，创业初期的氛围，cinematic, small business, determination",
+      "video_prompt": "镜头从店铺招牌开始下降，展示店内几个中年人在讨论，他们的表情认真而坚定，其中一人拍拍另一人的肩膀",
+      "narration": "后来他跟几个工友凑钱开了个小五金店。刚开始赔了不少，但他们没放弃。"
+    },
+    {
+      "chapter_id": 7,
+      "chapter_name": "再出发",
+      "shot_id": "7-01",
+      "duration": 5,
+      "image_prompt": "2000年初中国小城镇，五金店生意繁忙，中年店主热情招待顾客，店内货架整齐，阳光透过玻璃窗洒进来，积极向上的氛围，纪录片风格，cinematic, small business success",
+      "video_prompt": "镜头从店外开始推进到店内，店主正在热情地向顾客介绍商品，脸上带着自信的笑容",
+      "narration": "慢慢学，慢慢干。到两千年左右，生意总算稳定了。"
+    },
+    {
+      "chapter_id": 7,
+      "chapter_name": "再出发",
+      "shot_id": "7-02",
+      "duration": 10,
+      "image_prompt": "2000年代中国普通家庭，中年夫妻一起做饭，厨房虽然简单但整洁，两人配合默契，偶尔相视而笑，温馨的家庭氛围，自然光线，纪录片风格，cinematic, kitchen scene, couple",
+      "video_prompt": "镜头从厨房门口开始，丈夫在切菜，妻子在炒菜，两人偶尔交流几句，丈夫递过来一块尝尝味道，妻子点头微笑",
+      "narration": "日子慢慢好起来了。不是因为钱多了，是因为两个人一起扛过来了。"
+    },
+    {
+      "chapter_id": 7,
+      "chapter_name": "再出发",
+      "shot_id": "7-03",
+      "duration": 5,
+      "image_prompt": "2000年代中国家庭，孩子在书桌前写作业，父母在一旁陪伴，书架上有奖状和证书，温馨的台灯光线，教育氛围，纪录片风格，cinematic, family education scene",
+      "video_prompt": "镜头从孩子认真写作业的侧脸开始，缓慢拉远，展示父母在旁边默默陪伴的身影，窗外天色渐暗",
+      "narration": "他们省吃俭用，只为孩子能念好书，将来有个好出路。"
+    },
+    {
+      "chapter_id": 7,
+      "chapter_name": "再出发",
+      "shot_id": "7-04",
+      "duration": 5,
+      "image_prompt": "2010年代中国大学毕业典礼，穿着学士服的年轻人和父母合影，父母脸上洋溢着骄傲的笑容，背景是大学校门，阳光明媚，纪录片风格，cinematic, graduation ceremony",
+      "video_prompt": "镜头固定，一家三口面对镜头微笑，快门声响起，他们相拥庆祝，父亲眼眶湿润",
+      "narration": "孩子大学毕业那天，他偷偷擦了擦眼泪。这辈子值了。"
+    },
+    {
+      "chapter_id": 8,
+      "chapter_name": "岁月静好",
+      "shot_id": "8-01",
+      "duration": 5,
+      "image_prompt": "2024年中国城市公园清晨，一对老年夫妻手牵手散步，阳光透过树叶洒下斑驳的光影，温馨祥和的氛围，纪录片风格，cinematic, park morning, elderly couple",
+      "video_prompt": "跟拍镜头，老年夫妻手牵手在公园小路上慢步，阳光在他们身上形成美丽的光斑，两人偶尔交谈",
+      "narration": "现在没事就去公园转转，跟年轻时候比，日子好太多了。"
+    },
+    {
+      "chapter_id": 8,
+      "chapter_name": "岁月静好",
+      "shot_id": "8-02",
+      "duration": 10,
+      "image_prompt": "2024年中国现代家庭客厅，老年夫妻坐在沙发上翻看老照片，墙上挂着全家福，阳光透过窗户洒进来，温馨的现代装修，纪录片风格，cinematic, living room, photo album",
+      "video_prompt": "镜头从阳光洒落的窗户开始，缓慢移向沙发上的老夫妻，他们翻看相册，指着照片回忆，脸上露出幸福的微笑，偶尔相视而笑",
+      "narration": "翻开相册，那些年的苦和甜，都变成了回忆。他说，'感谢她，最难的时候，是她撑着这个家。'"
+    },
+    {
+      "chapter_id": 8,
+      "chapter_name": "岁月静好",
+      "shot_id": "8-03",
+      "duration": 5,
+      "image_prompt": "2024年中国家庭聚会，三代同堂，老人抱着孙子，全家人围坐在餐桌旁，欢声笑语，温馨幸福的氛围，自然光线，纪录片风格，cinematic, family gathering, three generations",
+      "video_prompt": "镜头从全家福照片开始，缓慢拉远，展示餐桌前一大家子人的欢乐场景，孩子们的笑声，老人慈祥的目光",
+      "narration": "她说，'知足了。这辈子虽然平凡，但走到今天，也挺好的。'"
+    },
+    {
+      "chapter_id": 8,
+      "chapter_name": "岁月静好",
+      "shot_id": "8-04",
+      "duration": 5,
+      "image_prompt": "2024年中国城市日落，老年夫妻坐在公园长椅上，看着夕阳西下，两人相依而坐，金色的阳光洒在他们身上，宁静祥和，纪录片风格，cinematic, sunset, elderly couple silhouette",
+      "video_prompt": "航拍镜头缓缓上升，从公园长椅上的老夫妻开始，渐渐展现整个城市的日落景象，金色的阳光洒满大地",
+      "narration": "岁月静好，来日可期。这，就是我们的来时路。"
+    }
+  ]
+}
+

@@ -1,0 +1,332 @@
+{
+  "title": "我们的来时路",
+  "duration": 149.8,
+  "video_width": 1920,
+  "video_height": 1080,
+  "cues": [
+    {
+      "index": 1,
+      "start_time": 0.0,
+      "end_time": 2.0,
+      "text": "【童年时光】",
+      "shot_id": "1-01",
+      "style": "Default",
+      "position": "center"
+    },
+    {
+      "index": 2,
+      "start_time": 0.3,
+      "end_time": 4.8,
+      "text": "那一年的冬天，雪下得很大。",
+      "shot_id": "1-01",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 3,
+      "start_time": 5.3,
+      "end_time": 9.8,
+      "text": "在这个普通的村子里，一个孩子来到了人间。",
+      "shot_id": "1-02",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 4,
+      "start_time": 10.3,
+      "end_time": 19.8,
+      "text": "那时候日子虽然苦，\n但孩子们的笑声从未停止。",
+      "shot_id": "1-03",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 5,
+      "start_time": 20.0,
+      "end_time": 22.0,
+      "text": "【求学路】",
+      "shot_id": "2-01",
+      "style": "Default",
+      "position": "center"
+    },
+    {
+      "index": 6,
+      "start_time": 20.3,
+      "end_time": 24.8,
+      "text": "上学是那个年代最大的奢望。",
+      "shot_id": "2-01",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 7,
+      "start_time": 25.3,
+      "end_time": 34.8,
+      "text": "每天来回十几里山路，风雨无阻。",
+      "shot_id": "2-02",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 8,
+      "start_time": 35.3,
+      "end_time": 39.8,
+      "text": "夜里，煤油灯下，是他最安静的时光。",
+      "shot_id": "2-03",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 9,
+      "start_time": 40.0,
+      "end_time": 42.0,
+      "text": "【进厂时代】",
+      "shot_id": "3-01",
+      "style": "Default",
+      "position": "center"
+    },
+    {
+      "index": 10,
+      "start_time": 40.3,
+      "end_time": 44.8,
+      "text": "那段进厂时代的日子，历历在目。",
+      "shot_id": "3-01",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 11,
+      "start_time": 45.3,
+      "end_time": 49.8,
+      "text": "那段进厂时代的日子，历历在目。",
+      "shot_id": "3-02",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 12,
+      "start_time": 50.3,
+      "end_time": 54.8,
+      "text": "那段进厂时代的日子，历历在目。",
+      "shot_id": "3-03",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 13,
+      "start_time": 55.0,
+      "end_time": 57.0,
+      "text": "【遇见你】",
+      "shot_id": "4-01",
+      "style": "Default",
+      "position": "center"
+    },
+    {
+      "index": 14,
+      "start_time": 55.3,
+      "end_time": 59.8,
+      "text": "那段遇见你的日子，历历在目。",
+      "shot_id": "4-01",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 15,
+      "start_time": 60.3,
+      "end_time": 64.8,
+      "text": "那段遇见你的日子，历历在目。",
+      "shot_id": "4-02",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 16,
+      "start_time": 65.3,
+      "end_time": 69.8,
+      "text": "那段遇见你的日子，历历在目。",
+      "shot_id": "4-03",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 17,
+      "start_time": 70.3,
+      "end_time": 74.8,
+      "text": "那段遇见你的日子，历历在目。",
+      "shot_id": "4-04",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 18,
+      "start_time": 75.0,
+      "end_time": 77.0,
+      "text": "【成家】",
+      "shot_id": "5-01",
+      "style": "Default",
+      "position": "center"
+    },
+    {
+      "index": 19,
+      "start_time": 75.3,
+      "end_time": 79.8,
+      "text": "那段成家的日子，历历在目。",
+      "shot_id": "5-01",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 20,
+      "start_time": 80.3,
+      "end_time": 84.8,
+      "text": "那段成家的日子，历历在目。",
+      "shot_id": "5-02",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 21,
+      "start_time": 85.3,
+      "end_time": 89.8,
+      "text": "那段成家的日子，历历在目。",
+      "shot_id": "5-03",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 22,
+      "start_time": 90.0,
+      "end_time": 92.0,
+      "text": "【风雨同舟】",
+      "shot_id": "6-01",
+      "style": "Default",
+      "position": "center"
+    },
+    {
+      "index": 23,
+      "start_time": 90.3,
+      "end_time": 94.8,
+      "text": "那段风雨同舟的日子，历历在目。",
+      "shot_id": "6-01",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 24,
+      "start_time": 95.3,
+      "end_time": 99.8,
+      "text": "那段风雨同舟的日子，历历在目。",
+      "shot_id": "6-02",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 25,
+      "start_time": 100.3,
+      "end_time": 104.8,
+      "text": "那段风雨同舟的日子，历历在目。",
+      "shot_id": "6-03",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 26,
+      "start_time": 105.3,
+      "end_time": 109.8,
+      "text": "那段风雨同舟的日子，历历在目。",
+      "shot_id": "6-04",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 27,
+      "start_time": 110.0,
+      "end_time": 112.0,
+      "text": "【再出发】",
+      "shot_id": "7-01",
+      "style": "Default",
+      "position": "center"
+    },
+    {
+      "index": 28,
+      "start_time": 110.3,
+      "end_time": 114.8,
+      "text": "那段再出发的日子，历历在目。",
+      "shot_id": "7-01",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 29,
+      "start_time": 115.3,
+      "end_time": 119.8,
+      "text": "那段再出发的日子，历历在目。",
+      "shot_id": "7-02",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 30,
+      "start_time": 120.3,
+      "end_time": 124.8,
+      "text": "那段再出发的日子，历历在目。",
+      "shot_id": "7-03",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 31,
+      "start_time": 125.3,
+      "end_time": 129.8,
+      "text": "那段再出发的日子，历历在目。",
+      "shot_id": "7-04",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 32,
+      "start_time": 130.0,
+      "end_time": 132.0,
+      "text": "【岁月静好】",
+      "shot_id": "8-01",
+      "style": "Default",
+      "position": "center"
+    },
+    {
+      "index": 33,
+      "start_time": 130.3,
+      "end_time": 134.8,
+      "text": "那段岁月静好的日子，历历在目。",
+      "shot_id": "8-01",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 34,
+      "start_time": 135.3,
+      "end_time": 139.8,
+      "text": "那段岁月静好的日子，历历在目。",
+      "shot_id": "8-02",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 35,
+      "start_time": 140.3,
+      "end_time": 144.8,
+      "text": "那段岁月静好的日子，历历在目。",
+      "shot_id": "8-03",
+      "style": "Default",
+      "position": "bottom"
+    },
+    {
+      "index": 36,
+      "start_time": 145.3,
+      "end_time": 149.8,
+      "text": "那段岁月静好的日子，历历在目。",
+      "shot_id": "8-04",
+      "style": "Default",
+      "position": "bottom"
+    }
+  ]
+}

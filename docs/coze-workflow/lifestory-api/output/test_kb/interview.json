@@ -1,0 +1,12 @@
+{
+  "documents": [
+    {
+      "id": "b42f2018da50",
+      "content": "这是测试访谈内容。这是第二段。",
+      "metadata": {
+        "paragraph_index": 0,
+        "type": "interview"
+      }
+    }
+  ]
+}

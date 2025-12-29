@@ -1,0 +1,9 @@
+{
+  "shot_id": "1-01",
+  "video_url": "mock://video/1-01_duration_5s.mp4",
+  "image_url": "https://via.placeholder.com/1920x1080/4A90A4/ffffff?text=Shot+1-01",
+  "video_prompt": "航拍镜头缓缓下降，俯瞰雪中村庄",
+  "duration": 5,
+  "model": "mock",
+  "generated_at": "2025-12-29T01:41:32.083909"
+}

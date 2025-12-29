@@ -1,0 +1,14 @@
+{
+  "documents": [
+    {
+      "id": "c8c5372ac623",
+      "content": "测试人物：这是测试人物描述",
+      "metadata": {
+        "type": "character",
+        "name": "测试人物",
+        "relationship": "测试关系",
+        "traits": []
+      }
+    }
+  ]
+}

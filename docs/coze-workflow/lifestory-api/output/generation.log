@@ -1,0 +1,11 @@
+[2025-12-26 21:30:04] [INFO] 信息提取完成
+[2025-12-26 21:30:04] [INFO] 全局设定完成
+[2025-12-26 21:30:04] [INFO] 章节大纲完成
+[2025-12-26 21:30:04] [WARNING] 第1-1节质量问题: [{'type': 'word_count', 'severity': 'error', 'message': '字数不足: 3699 < 5000'}]
+[2025-12-26 21:30:04] [WARNING] 第1-2节质量问题: [{'type': 'word_count', 'severity': 'error', 'message': '字数不足: 2799 < 5000'}]
+[2025-12-26 21:30:04] [WARNING] 第1-3节质量问题: [{'type': 'word_count', 'severity': 'error', 'message': '字数不足: 2206 < 5000'}, {'type': 'dialogue', 'severity': 'warning', 'message': '对话较少: 4 处'}]
+[2025-12-26 21:30:04] [INFO] 第1章完成
+[2025-12-26 21:30:04] [INFO] 序言后记完成
+[2025-12-26 21:30:04] [SUCCESS] 传记生成完成！
+[2025-12-26 21:30:04] [SUCCESS] HTML已保存: output/final_demo.html
+[2025-12-26 21:30:04] [SUCCESS] JSON已保存: output/final_demo.json

@@ -1,0 +1,9 @@
+{
+  "shot_id": "2-03",
+  "video_url": "mock://video/2-03_duration_5s.mp4",
+  "image_url": "https://via.placeholder.com/1920x1080/7B9E89/ffffff?text=Shot+2-03",
+  "video_prompt": "固定镜头，灯光摇曳",
+  "duration": 5,
+  "model": "mock",
+  "generated_at": "2025-12-29T01:50:32.914683"
+}

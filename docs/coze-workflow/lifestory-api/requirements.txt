@@ -1,0 +1,26 @@
+# 人生传记生成系统 - 依赖列表
+
+# HTTP请求
+requests>=2.28.0
+
+# 异步支持
+aiohttp>=3.8.0
+asyncio-throttle>=1.0.0
+
+# 数据处理
+python-dotenv>=1.0.0
+
+# 进度显示
+tqdm>=4.64.0
+rich>=13.0.0
+
+# Markdown处理
+markdown>=3.4.0
+
+# 日志
+loguru>=0.7.0
+
+# 测试
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+

@@ -1,0 +1,2002 @@
+{
+  "id": "6bcf27de-f6ce-4406-a160-7fd42ebd65db",
+  "name": "我们的来时路",
+  "created_time": 1766944237444070,
+  "canvas_config": {
+    "width": 1920,
+    "height": 1080,
+    "ratio": "1920:1080"
+  },
+  "fps": 30,
+  "duration": 150000000,
+  "tracks": {
+    "video": [
+      {
+        "segments": [
+          {
+            "id": "6f3e0a1d-56ca-4361-b9d5-0353af7aa6b5",
+            "material_id": "8a1edf6c-3e1d-4f4a-83e5-ac23e096a3a0",
+            "target_timerange": {
+              "start": 0,
+              "duration": 5000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 5000000
+            }
+          },
+          {
+            "id": "4a1963f1-73b9-441d-b362-1d86c8cba16a",
+            "material_id": "4252fcf2-611e-46e9-b125-de56331b21ac",
+            "target_timerange": {
+              "start": 5000000,
+              "duration": 5000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 5000000
+            }
+          },
+          {
+            "id": "a38226f9-1fb3-48c0-96a4-60a6e2c817d5",
+            "material_id": "5272ecbf-12e3-4bc8-8174-78b3f0599df4",
+            "target_timerange": {
+              "start": 10000000,
+              "duration": 10000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 10000000
+            }
+          },
+          {
+            "id": "78d5e6b2-e342-45e9-a8f3-78bd71d9e3c1",
+            "material_id": "f12fe287-cdd8-4f82-95f8-34b13499e8c3",
+            "target_timerange": {
+              "start": 20000000,
+              "duration": 5000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 5000000
+            }
+          },
+          {
+            "id": "8486c3ac-780f-4d3b-bb75-31785ee9d64e",
+            "material_id": "0d4a89a5-f23c-4598-aa69-5e8b89657efa",
+            "target_timerange": {
+              "start": 25000000,
+              "duration": 10000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 10000000
+            }
+          },
+          {
+            "id": "53890fe5-452c-463f-87f8-a7411cc976a8",
+            "material_id": "c49f85fe-3960-4de7-adab-88448ea7c05b",
+            "target_timerange": {
+              "start": 35000000,
+              "duration": 5000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 5000000
+            }
+          },
+          {
+            "id": "e59b2883-32d6-43b6-80b0-102991ddd891",
+            "material_id": "27cae0c4-37fb-4003-a3a1-7bde7af21f47",
+            "target_timerange": {
+              "start": 40000000,
+              "duration": 5000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 5000000
+            }
+          },
+          {
+            "id": "eaecee0f-32ab-4e99-9141-e8c9c6b0f7e0",
+            "material_id": "eec8d3cf-e0c4-4fd5-a40e-3097f56c9485",
+            "target_timerange": {
+              "start": 45000000,
+              "duration": 5000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 5000000
+            }
+          },
+          {
+            "id": "b4f1c918-d32a-4939-a86a-535be6c30c0e",
+            "material_id": "c7f4ee8f-e889-4827-9fe0-47e8eed76476",
+            "target_timerange": {
+              "start": 50000000,
+              "duration": 5000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 5000000
+            }
+          },
+          {
+            "id": "27bd9522-dcc8-456f-b810-956316f05b26",
+            "material_id": "7dddecf3-fbfc-4721-9c93-70c806468bb6",
+            "target_timerange": {
+              "start": 55000000,
+              "duration": 5000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 5000000
+            }
+          },
+          {
+            "id": "690bb1b8-22e7-4435-8b83-f41f77555237",
+            "material_id": "9a31df46-0b90-42a1-8243-ffeea067f601",
+            "target_timerange": {
+              "start": 60000000,
+              "duration": 5000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 5000000
+            }
+          },
+          {
+            "id": "82fbe162-914f-4cc2-9b4b-0e0f96920a54",
+            "material_id": "93967fa2-bd8c-4cb9-aae3-9989dfbb3d9c",
+            "target_timerange": {
+              "start": 65000000,
+              "duration": 5000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 5000000
+            }
+          },
+          {
+            "id": "54a69508-3ed5-4eff-8b97-6a31c45423b8",
+            "material_id": "1f00ca35-f6c3-40c3-84e3-fadf29a3c513",
+            "target_timerange": {
+              "start": 70000000,
+              "duration": 5000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 5000000
+            }
+          },
+          {
+            "id": "d0b7e753-5b8d-4004-ac1e-f2dd526b8e26",
+            "material_id": "61bb4e87-2f7b-4e29-a2d2-c670f64e1e34",
+            "target_timerange": {
+              "start": 75000000,
+              "duration": 5000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 5000000
+            }
+          },
+          {
+            "id": "2e3a269b-c9a9-419e-9808-a3632282e3b5",
+            "material_id": "59c632ca-aaf8-4d58-be4b-06d60528396e",
+            "target_timerange": {
+              "start": 80000000,
+              "duration": 5000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 5000000
+            }
+          },
+          {
+            "id": "2943101e-9462-49f6-8d80-ecb40299e5a4",
+            "material_id": "44b59b22-72a5-4a4b-a71c-fd1e9518b856",
+            "target_timerange": {
+              "start": 85000000,
+              "duration": 5000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 5000000
+            }
+          },
+          {
+            "id": "7c742550-feee-41b2-93dd-6fadb475ebf0",
+            "material_id": "6deca35b-3a46-4684-86c1-ae5b4aca4b1a",
+            "target_timerange": {
+              "start": 90000000,
+              "duration": 5000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 5000000
+            }
+          },
+          {
+            "id": "0df771a6-8193-4fb8-bad1-888de5e382ec",
+            "material_id": "f936699d-5bbc-4036-935e-c68c94f999f8",
+            "target_timerange": {
+              "start": 95000000,
+              "duration": 5000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 5000000
+            }
+          },
+          {
+            "id": "4bbaba6a-be25-4aea-83a6-d3634f9dc2d7",
+            "material_id": "44eb3546-542b-4960-9157-ce9b4952c8a8",
+            "target_timerange": {
+              "start": 100000000,
+              "duration": 5000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 5000000
+            }
+          },
+          {
+            "id": "bab88e7f-2072-4ece-884c-3feaa679e0d2",
+            "material_id": "16efb5ee-c324-42d9-9402-14f93decd9a3",
+            "target_timerange": {
+              "start": 105000000,
+              "duration": 5000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 5000000
+            }
+          },
+          {
+            "id": "db8537f1-1091-453d-879e-7f183282d198",
+            "material_id": "e523b32c-d552-4033-bbce-230773ce1e73",
+            "target_timerange": {
+              "start": 110000000,
+              "duration": 5000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 5000000
+            }
+          },
+          {
+            "id": "2d9d7adb-d811-4f4d-8859-e0f55a25d1e6",
+            "material_id": "bbd11a5b-2326-4655-9d1a-51abd14a76a9",
+            "target_timerange": {
+              "start": 115000000,
+              "duration": 5000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 5000000
+            }
+          },
+          {
+            "id": "9a9d97cd-8b54-4535-92a9-24b6744999aa",
+            "material_id": "96b70cba-dae6-40e0-bffd-be72ef00ab3e",
+            "target_timerange": {
+              "start": 120000000,
+              "duration": 5000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 5000000
+            }
+          },
+          {
+            "id": "a8b7ba6d-e8f1-4fb5-8831-a429af231819",
+            "material_id": "16ce1db3-402c-4265-bb0c-31c168617fcc",
+            "target_timerange": {
+              "start": 125000000,
+              "duration": 5000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 5000000
+            }
+          },
+          {
+            "id": "621c604f-6aad-42f3-85ac-6f95322a6774",
+            "material_id": "f20c3b1b-3b7b-4e33-98f4-915feb770382",
+            "target_timerange": {
+              "start": 130000000,
+              "duration": 5000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 5000000
+            }
+          },
+          {
+            "id": "96624090-ec5f-4dc1-89cc-92e46b9294a1",
+            "material_id": "9329859f-b4be-4be5-b8c0-fd380735914a",
+            "target_timerange": {
+              "start": 135000000,
+              "duration": 5000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 5000000
+            }
+          },
+          {
+            "id": "9876d256-6a3e-4a80-ae80-60ef929da0b0",
+            "material_id": "0091e73b-cce6-4129-ab8e-1e38785c71a4",
+            "target_timerange": {
+              "start": 140000000,
+              "duration": 5000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 5000000
+            }
+          },
+          {
+            "id": "3dad6a59-67d0-474a-80e9-9d26ca2c4688",
+            "material_id": "42386064-1207-499d-bfba-a137fc1c04d9",
+            "target_timerange": {
+              "start": 145000000,
+              "duration": 5000000
+            },
+            "source_timerange": {
+              "start": 0,
+              "duration": 5000000
+            }
+          }
+        ]
+      }
+    ],
+    "audio": [
+      {
+        "segments": [
+          {
+            "id": "9a8c05de-92f3-4c78-b147-8d9aac598d16",
+            "material_id": "3215a90f-5da0-4eaa-b717-c5b752de0631",
+            "target_timerange": {
+              "start": 0,
+              "duration": 3710000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "7f00af87-6af6-4202-94a0-1343445bdf72",
+            "material_id": "bc909f39-0684-440b-ae3c-cef732d8a52f",
+            "target_timerange": {
+              "start": 5000000,
+              "duration": 5710000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "a36d5f61-6f0d-4a0d-98fe-55e25ddaf351",
+            "material_id": "0bc070c2-3897-45f2-bf20-602670d44553",
+            "target_timerange": {
+              "start": 10000000,
+              "duration": 6000000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "9f2320fb-9680-4479-8142-e330cf1b4847",
+            "material_id": "fab0cc16-93bb-4e48-befe-545985b13c11",
+            "target_timerange": {
+              "start": 20000000,
+              "duration": 3710000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "88bf5aff-2a55-4838-9a79-f161aa8e14a5",
+            "material_id": "9e0a3eac-904a-4f63-a410-b3bee258be1f",
+            "target_timerange": {
+              "start": 25000000,
+              "duration": 4290000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "679b25c3-2b14-41c0-aafa-2a5fc3e4419d",
+            "material_id": "b0177a73-3869-48ae-b5ee-971dbe26aec0",
+            "target_timerange": {
+              "start": 35000000,
+              "duration": 4860000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "a84c1e7a-5e6d-4369-a6e4-bb44286e27ad",
+            "material_id": "900b8f30-7096-4174-b216-a53668763c22",
+            "target_timerange": {
+              "start": 40000000,
+              "duration": 4290000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "f4b6e015-3fc4-47c6-90c1-299ae98ebb2e",
+            "material_id": "ecf67014-6d75-40f4-9be7-16ec97a378c9",
+            "target_timerange": {
+              "start": 45000000,
+              "duration": 4290000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "f5badc39-47e6-4b6e-9ff1-95dce09e6a33",
+            "material_id": "054956d3-0544-4584-abcf-04454dedc78a",
+            "target_timerange": {
+              "start": 50000000,
+              "duration": 4290000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "68e3745f-0d2a-4d2e-ba2a-96701786e125",
+            "material_id": "70cad2eb-10a6-4432-8529-7c4fa1b04ab8",
+            "target_timerange": {
+              "start": 55000000,
+              "duration": 4000000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "b3a8e5e2-f88d-4df9-a681-90e1c4d57536",
+            "material_id": "ec12bf7d-393b-4035-91ee-4f0b8adf6112",
+            "target_timerange": {
+              "start": 60000000,
+              "duration": 4000000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "58c7dbec-8b8e-4702-b6fc-a653830a0ecc",
+            "material_id": "61c92628-0025-40ab-acdc-c51039afa653",
+            "target_timerange": {
+              "start": 65000000,
+              "duration": 4000000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "5482763a-058e-4d28-a9b1-7626ea538a02",
+            "material_id": "b8592f3c-8bc8-4baf-9cd7-d05f2b75b41d",
+            "target_timerange": {
+              "start": 70000000,
+              "duration": 4000000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "58a12d83-eb2d-47f2-8d89-5a854e0f2251",
+            "material_id": "d3981386-ab6e-447e-8aee-1b8ab5d3049f",
+            "target_timerange": {
+              "start": 75000000,
+              "duration": 3710000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "3428a18a-e1af-47f1-ac8a-2e6ed8cb64eb",
+            "material_id": "2f75c20f-63cb-457f-87f4-3eb2dbdb2a12",
+            "target_timerange": {
+              "start": 80000000,
+              "duration": 3710000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "e2b53219-c332-44fa-9abc-b1af8adaafb1",
+            "material_id": "5a01dc86-15a3-4fb9-aefb-7064cf2ef38e",
+            "target_timerange": {
+              "start": 85000000,
+              "duration": 3710000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "dfcff137-6131-4b3b-ab63-1514052331f4",
+            "material_id": "2855e80a-43f2-4ce1-99d4-8ae2c3825017",
+            "target_timerange": {
+              "start": 90000000,
+              "duration": 4290000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "57d81a79-5e4e-4b4a-8917-ef1408f3c83b",
+            "material_id": "3783199c-0f41-4f05-a29b-dd35a463addb",
+            "target_timerange": {
+              "start": 95000000,
+              "duration": 4290000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "7408a04c-3b56-4f09-8b30-b9b19e786af5",
+            "material_id": "820142f8-34a0-445e-9c61-ec79d4c839af",
+            "target_timerange": {
+              "start": 100000000,
+              "duration": 4290000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "0783e400-b93e-41bf-9b52-70673fa8410b",
+            "material_id": "28124815-f053-4616-a3be-4642dc5dd648",
+            "target_timerange": {
+              "start": 105000000,
+              "duration": 4290000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "1a36a1e5-0f9c-4fa6-b56e-fdd6953fe24a",
+            "material_id": "b3d61655-2f66-49ab-a11b-98645ec3eb43",
+            "target_timerange": {
+              "start": 110000000,
+              "duration": 4000000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "7f8f1797-abc5-48af-84e6-7b5f8b114a0f",
+            "material_id": "ab280c75-0636-4150-b387-54d998b8cdcf",
+            "target_timerange": {
+              "start": 115000000,
+              "duration": 4000000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "34c8f3f6-0e53-400f-955f-6649308197d1",
+            "material_id": "16b39c32-5e9d-4f67-ba78-3e4439b6b09a",
+            "target_timerange": {
+              "start": 120000000,
+              "duration": 4000000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "a61a3c21-e7e9-41a2-ad1a-9398c6ba6be8",
+            "material_id": "f93ecbd9-c8a2-42df-bdab-13850367ba3a",
+            "target_timerange": {
+              "start": 125000000,
+              "duration": 4000000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "95fb359f-8e90-4f42-8ce8-18025a915588",
+            "material_id": "8c141185-2bde-46d8-97bb-b16be542b5ed",
+            "target_timerange": {
+              "start": 130000000,
+              "duration": 4290000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "db5f8917-a258-49d4-950a-f68bfc66e2df",
+            "material_id": "4ba122c3-6b21-4a34-85d8-ef9f4a6e6220",
+            "target_timerange": {
+              "start": 135000000,
+              "duration": 4290000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "c3995eb9-846a-4603-ab7f-10c6e3fba7f6",
+            "material_id": "4f8834e2-9baa-4997-ae92-d095cd42fd68",
+            "target_timerange": {
+              "start": 140000000,
+              "duration": 4290000
+            },
+            "volume": 1.0
+          },
+          {
+            "id": "36444a17-3d67-4c79-902b-00570a92d2a8",
+            "material_id": "2ab51cb2-e54b-421b-aa14-b5a1d6549d73",
+            "target_timerange": {
+              "start": 145000000,
+              "duration": 4290000
+            },
+            "volume": 1.0
+          }
+        ]
+      }
+    ],
+    "text": [
+      {
+        "segments": [
+          {
+            "id": "44ee0e2b-59a6-4a9a-87a0-4a369886af09",
+            "content": "【童年时光】",
+            "target_timerange": {
+              "start": 0,
+              "duration": 2000000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "0812b1be-a6e3-4ff5-9219-ac2d8eb6ef3a",
+            "content": "那一年的冬天，雪下得很大。",
+            "target_timerange": {
+              "start": 300000,
+              "duration": 4500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "94436014-6151-43ce-add2-b2b997653efb",
+            "content": "在这个普通的村子里，一个孩子来到了人间。",
+            "target_timerange": {
+              "start": 5300000,
+              "duration": 4500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "067dff30-616d-473f-b96f-411d21a4dc35",
+            "content": "那时候日子虽然苦，\n但孩子们的笑声从未停止。",
+            "target_timerange": {
+              "start": 10300000,
+              "duration": 9500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "099bfa18-f5a3-4558-96ad-ea8e97168326",
+            "content": "【求学路】",
+            "target_timerange": {
+              "start": 20000000,
+              "duration": 2000000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "20d0e792-ffa5-4744-a400-bd1fa598b35a",
+            "content": "上学是那个年代最大的奢望。",
+            "target_timerange": {
+              "start": 20300000,
+              "duration": 4500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "70ba778c-ca5e-409e-9ef2-eb7195173452",
+            "content": "每天来回十几里山路，风雨无阻。",
+            "target_timerange": {
+              "start": 25300000,
+              "duration": 9499999
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "7059631e-e38e-4e0f-898e-65f088a56a80",
+            "content": "夜里，煤油灯下，是他最安静的时光。",
+            "target_timerange": {
+              "start": 35300000,
+              "duration": 4500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "cd248c01-115d-4af1-aeb4-aa3a14b9b607",
+            "content": "【进厂时代】",
+            "target_timerange": {
+              "start": 40000000,
+              "duration": 2000000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "a936b21b-8eac-44f9-9a4a-c93b8a6609bb",
+            "content": "那段进厂时代的日子，历历在目。",
+            "target_timerange": {
+              "start": 40300000,
+              "duration": 4500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "9713a386-44bf-4faa-a9bc-aef42e239f53",
+            "content": "那段进厂时代的日子，历历在目。",
+            "target_timerange": {
+              "start": 45300000,
+              "duration": 4500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "d72a86aa-6d25-463d-8416-54f54c8ecb36",
+            "content": "那段进厂时代的日子，历历在目。",
+            "target_timerange": {
+              "start": 50300000,
+              "duration": 4500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "213c1617-9736-4921-844f-108579a8020f",
+            "content": "【遇见你】",
+            "target_timerange": {
+              "start": 55000000,
+              "duration": 2000000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "8f867ef5-49e3-4ec9-ae3c-fb38f59ca91f",
+            "content": "那段遇见你的日子，历历在目。",
+            "target_timerange": {
+              "start": 55300000,
+              "duration": 4500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "2a0ef923-2c73-4635-b87b-84298d0c536a",
+            "content": "那段遇见你的日子，历历在目。",
+            "target_timerange": {
+              "start": 60300000,
+              "duration": 4500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "02c9d811-2b17-47c6-9177-31adac785c38",
+            "content": "那段遇见你的日子，历历在目。",
+            "target_timerange": {
+              "start": 65300000,
+              "duration": 4500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "5d8590df-b941-4f62-bc7b-c6d481997592",
+            "content": "那段遇见你的日子，历历在目。",
+            "target_timerange": {
+              "start": 70300000,
+              "duration": 4500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "5517b8e8-5709-4593-8470-b2157ba1bcfd",
+            "content": "【成家】",
+            "target_timerange": {
+              "start": 75000000,
+              "duration": 2000000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "90cb5075-fe0d-475b-ba0f-6b449b7670d1",
+            "content": "那段成家的日子，历历在目。",
+            "target_timerange": {
+              "start": 75300000,
+              "duration": 4500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "d4eae983-2e06-4885-a1aa-432042d1124c",
+            "content": "那段成家的日子，历历在目。",
+            "target_timerange": {
+              "start": 80300000,
+              "duration": 4500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "0b53c971-4c5d-468e-8237-f8045ba433ae",
+            "content": "那段成家的日子，历历在目。",
+            "target_timerange": {
+              "start": 85300000,
+              "duration": 4500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "a69e07a7-7ea6-4e00-9735-c22e79002bf5",
+            "content": "【风雨同舟】",
+            "target_timerange": {
+              "start": 90000000,
+              "duration": 2000000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "0569cb51-6650-4f55-94f5-e658cf4568fb",
+            "content": "那段风雨同舟的日子，历历在目。",
+            "target_timerange": {
+              "start": 90300000,
+              "duration": 4500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "be3e46d4-aeea-4e46-b668-f3c725b595a0",
+            "content": "那段风雨同舟的日子，历历在目。",
+            "target_timerange": {
+              "start": 95300000,
+              "duration": 4500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "62f23170-5419-4787-b113-a194a3fbb5b2",
+            "content": "那段风雨同舟的日子，历历在目。",
+            "target_timerange": {
+              "start": 100300000,
+              "duration": 4500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "7cdcb12f-3687-4598-a02f-86e41f914205",
+            "content": "那段风雨同舟的日子，历历在目。",
+            "target_timerange": {
+              "start": 105300000,
+              "duration": 4500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "eaf97e1a-020d-4f05-8da0-f2d055dc441c",
+            "content": "【再出发】",
+            "target_timerange": {
+              "start": 110000000,
+              "duration": 2000000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "e89d4b0f-c483-4b6f-a0c4-7683475851cd",
+            "content": "那段再出发的日子，历历在目。",
+            "target_timerange": {
+              "start": 110300000,
+              "duration": 4500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "78f447fc-0e00-4506-8fc6-8aacfb9e9a1a",
+            "content": "那段再出发的日子，历历在目。",
+            "target_timerange": {
+              "start": 115300000,
+              "duration": 4500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "fe32d4aa-cbbb-4941-a68d-64daab53b4e3",
+            "content": "那段再出发的日子，历历在目。",
+            "target_timerange": {
+              "start": 120300000,
+              "duration": 4500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "98f24bba-7041-4e48-9344-ae313b9f8bd7",
+            "content": "那段再出发的日子，历历在目。",
+            "target_timerange": {
+              "start": 125300000,
+              "duration": 4500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "96883176-4b62-4788-84eb-a23438eb869a",
+            "content": "【岁月静好】",
+            "target_timerange": {
+              "start": 130000000,
+              "duration": 2000000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "50e8f147-87cc-4625-bbd5-118bb861f35a",
+            "content": "那段岁月静好的日子，历历在目。",
+            "target_timerange": {
+              "start": 130300000,
+              "duration": 4500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "29a12fdb-f688-4c1f-acff-9a7e12056bdd",
+            "content": "那段岁月静好的日子，历历在目。",
+            "target_timerange": {
+              "start": 135300000,
+              "duration": 4500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "9158fd7b-be24-4c3f-bdc2-cd18ee041069",
+            "content": "那段岁月静好的日子，历历在目。",
+            "target_timerange": {
+              "start": 140300000,
+              "duration": 4500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          },
+          {
+            "id": "64eb0a14-bc1f-4c83-8c4d-4ef43acd6ee9",
+            "content": "那段岁月静好的日子，历历在目。",
+            "target_timerange": {
+              "start": 145300000,
+              "duration": 4500000
+            },
+            "font": {
+              "name": "Microsoft YaHei",
+              "size": 48
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.9
+            },
+            "style": {
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stroke_color": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stroke_width": 0.1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "materials": [
+    {
+      "id": "8a1edf6c-3e1d-4f4a-83e5-ac23e096a3a0",
+      "type": "video",
+      "path": "output/full_test/videos/1-01_mock.mp4",
+      "duration": 5000000
+    },
+    {
+      "id": "3215a90f-5da0-4eaa-b717-c5b752de0631",
+      "type": "audio",
+      "path": "output/full_test/audio/1-01.mp3",
+      "duration": 3710000
+    },
+    {
+      "id": "4252fcf2-611e-46e9-b125-de56331b21ac",
+      "type": "video",
+      "path": "output/full_test/videos/1-02_mock.mp4",
+      "duration": 5000000
+    },
+    {
+      "id": "bc909f39-0684-440b-ae3c-cef732d8a52f",
+      "type": "audio",
+      "path": "output/full_test/audio/1-02.mp3",
+      "duration": 5710000
+    },
+    {
+      "id": "5272ecbf-12e3-4bc8-8174-78b3f0599df4",
+      "type": "video",
+      "path": "output/full_test/videos/1-03_mock.mp4",
+      "duration": 10000000
+    },
+    {
+      "id": "0bc070c2-3897-45f2-bf20-602670d44553",
+      "type": "audio",
+      "path": "output/full_test/audio/1-03.mp3",
+      "duration": 6000000
+    },
+    {
+      "id": "f12fe287-cdd8-4f82-95f8-34b13499e8c3",
+      "type": "video",
+      "path": "output/full_test/videos/2-01_mock.mp4",
+      "duration": 5000000
+    },
+    {
+      "id": "fab0cc16-93bb-4e48-befe-545985b13c11",
+      "type": "audio",
+      "path": "output/full_test/audio/2-01.mp3",
+      "duration": 3710000
+    },
+    {
+      "id": "0d4a89a5-f23c-4598-aa69-5e8b89657efa",
+      "type": "video",
+      "path": "output/full_test/videos/2-02_mock.mp4",
+      "duration": 10000000
+    },
+    {
+      "id": "9e0a3eac-904a-4f63-a410-b3bee258be1f",
+      "type": "audio",
+      "path": "output/full_test/audio/2-02.mp3",
+      "duration": 4290000
+    },
+    {
+      "id": "c49f85fe-3960-4de7-adab-88448ea7c05b",
+      "type": "video",
+      "path": "output/full_test/videos/2-03_mock.mp4",
+      "duration": 5000000
+    },
+    {
+      "id": "b0177a73-3869-48ae-b5ee-971dbe26aec0",
+      "type": "audio",
+      "path": "output/full_test/audio/2-03.mp3",
+      "duration": 4860000
+    },
+    {
+      "id": "27cae0c4-37fb-4003-a3a1-7bde7af21f47",
+      "type": "video",
+      "path": "output/full_test/videos/3-01_mock.mp4",
+      "duration": 5000000
+    },
+    {
+      "id": "900b8f30-7096-4174-b216-a53668763c22",
+      "type": "audio",
+      "path": "output/full_test/audio/3-01.mp3",
+      "duration": 4290000
+    },
+    {
+      "id": "eec8d3cf-e0c4-4fd5-a40e-3097f56c9485",
+      "type": "video",
+      "path": "output/full_test/videos/3-02_mock.mp4",
+      "duration": 5000000
+    },
+    {
+      "id": "ecf67014-6d75-40f4-9be7-16ec97a378c9",
+      "type": "audio",
+      "path": "output/full_test/audio/3-02.mp3",
+      "duration": 4290000
+    },
+    {
+      "id": "c7f4ee8f-e889-4827-9fe0-47e8eed76476",
+      "type": "video",
+      "path": "output/full_test/videos/3-03_mock.mp4",
+      "duration": 5000000
+    },
+    {
+      "id": "054956d3-0544-4584-abcf-04454dedc78a",
+      "type": "audio",
+      "path": "output/full_test/audio/3-03.mp3",
+      "duration": 4290000
+    },
+    {
+      "id": "7dddecf3-fbfc-4721-9c93-70c806468bb6",
+      "type": "video",
+      "path": "output/full_test/videos/4-01_mock.mp4",
+      "duration": 5000000
+    },
+    {
+      "id": "70cad2eb-10a6-4432-8529-7c4fa1b04ab8",
+      "type": "audio",
+      "path": "output/full_test/audio/4-01.mp3",
+      "duration": 4000000
+    },
+    {
+      "id": "9a31df46-0b90-42a1-8243-ffeea067f601",
+      "type": "video",
+      "path": "output/full_test/videos/4-02_mock.mp4",
+      "duration": 5000000
+    },
+    {
+      "id": "ec12bf7d-393b-4035-91ee-4f0b8adf6112",
+      "type": "audio",
+      "path": "output/full_test/audio/4-02.mp3",
+      "duration": 4000000
+    },
+    {
+      "id": "93967fa2-bd8c-4cb9-aae3-9989dfbb3d9c",
+      "type": "video",
+      "path": "output/full_test/videos/4-03_mock.mp4",
+      "duration": 5000000
+    },
+    {
+      "id": "61c92628-0025-40ab-acdc-c51039afa653",
+      "type": "audio",
+      "path": "output/full_test/audio/4-03.mp3",
+      "duration": 4000000
+    },
+    {
+      "id": "1f00ca35-f6c3-40c3-84e3-fadf29a3c513",
+      "type": "video",
+      "path": "output/full_test/videos/4-04_mock.mp4",
+      "duration": 5000000
+    },
+    {
+      "id": "b8592f3c-8bc8-4baf-9cd7-d05f2b75b41d",
+      "type": "audio",
+      "path": "output/full_test/audio/4-04.mp3",
+      "duration": 4000000
+    },
+    {
+      "id": "61bb4e87-2f7b-4e29-a2d2-c670f64e1e34",
+      "type": "video",
+      "path": "output/full_test/videos/5-01_mock.mp4",
+      "duration": 5000000
+    },
+    {
+      "id": "d3981386-ab6e-447e-8aee-1b8ab5d3049f",
+      "type": "audio",
+      "path": "output/full_test/audio/5-01.mp3",
+      "duration": 3710000
+    },
+    {
+      "id": "59c632ca-aaf8-4d58-be4b-06d60528396e",
+      "type": "video",
+      "path": "output/full_test/videos/5-02_mock.mp4",
+      "duration": 5000000
+    },
+    {
+      "id": "2f75c20f-63cb-457f-87f4-3eb2dbdb2a12",
+      "type": "audio",
+      "path": "output/full_test/audio/5-02.mp3",
+      "duration": 3710000
+    },
+    {
+      "id": "44b59b22-72a5-4a4b-a71c-fd1e9518b856",
+      "type": "video",
+      "path": "output/full_test/videos/5-03_mock.mp4",
+      "duration": 5000000
+    },
+    {
+      "id": "5a01dc86-15a3-4fb9-aefb-7064cf2ef38e",
+      "type": "audio",
+      "path": "output/full_test/audio/5-03.mp3",
+      "duration": 3710000
+    },
+    {
+      "id": "6deca35b-3a46-4684-86c1-ae5b4aca4b1a",
+      "type": "video",
+      "path": "output/full_test/videos/6-01_mock.mp4",
+      "duration": 5000000
+    },
+    {
+      "id": "2855e80a-43f2-4ce1-99d4-8ae2c3825017",
+      "type": "audio",
+      "path": "output/full_test/audio/6-01.mp3",
+      "duration": 4290000
+    },
+    {
+      "id": "f936699d-5bbc-4036-935e-c68c94f999f8",
+      "type": "video",
+      "path": "output/full_test/videos/6-02_mock.mp4",
+      "duration": 5000000
+    },
+    {
+      "id": "3783199c-0f41-4f05-a29b-dd35a463addb",
+      "type": "audio",
+      "path": "output/full_test/audio/6-02.mp3",
+      "duration": 4290000
+    },
+    {
+      "id": "44eb3546-542b-4960-9157-ce9b4952c8a8",
+      "type": "video",
+      "path": "output/full_test/videos/6-03_mock.mp4",
+      "duration": 5000000
+    },
+    {
+      "id": "820142f8-34a0-445e-9c61-ec79d4c839af",
+      "type": "audio",
+      "path": "output/full_test/audio/6-03.mp3",
+      "duration": 4290000
+    },
+    {
+      "id": "16efb5ee-c324-42d9-9402-14f93decd9a3",
+      "type": "video",
+      "path": "output/full_test/videos/6-04_mock.mp4",
+      "duration": 5000000
+    },
+    {
+      "id": "28124815-f053-4616-a3be-4642dc5dd648",
+      "type": "audio",
+      "path": "output/full_test/audio/6-04.mp3",
+      "duration": 4290000
+    },
+    {
+      "id": "e523b32c-d552-4033-bbce-230773ce1e73",
+      "type": "video",
+      "path": "output/full_test/videos/7-01_mock.mp4",
+      "duration": 5000000
+    },
+    {
+      "id": "b3d61655-2f66-49ab-a11b-98645ec3eb43",
+      "type": "audio",
+      "path": "output/full_test/audio/7-01.mp3",
+      "duration": 4000000
+    },
+    {
+      "id": "bbd11a5b-2326-4655-9d1a-51abd14a76a9",
+      "type": "video",
+      "path": "output/full_test/videos/7-02_mock.mp4",
+      "duration": 5000000
+    },
+    {
+      "id": "ab280c75-0636-4150-b387-54d998b8cdcf",
+      "type": "audio",
+      "path": "output/full_test/audio/7-02.mp3",
+      "duration": 4000000
+    },
+    {
+      "id": "96b70cba-dae6-40e0-bffd-be72ef00ab3e",
+      "type": "video",
+      "path": "output/full_test/videos/7-03_mock.mp4",
+      "duration": 5000000
+    },
+    {
+      "id": "16b39c32-5e9d-4f67-ba78-3e4439b6b09a",
+      "type": "audio",
+      "path": "output/full_test/audio/7-03.mp3",
+      "duration": 4000000
+    },
+    {
+      "id": "16ce1db3-402c-4265-bb0c-31c168617fcc",
+      "type": "video",
+      "path": "output/full_test/videos/7-04_mock.mp4",
+      "duration": 5000000
+    },
+    {
+      "id": "f93ecbd9-c8a2-42df-bdab-13850367ba3a",
+      "type": "audio",
+      "path": "output/full_test/audio/7-04.mp3",
+      "duration": 4000000
+    },
+    {
+      "id": "f20c3b1b-3b7b-4e33-98f4-915feb770382",
+      "type": "video",
+      "path": "output/full_test/videos/8-01_mock.mp4",
+      "duration": 5000000
+    },
+    {
+      "id": "8c141185-2bde-46d8-97bb-b16be542b5ed",
+      "type": "audio",
+      "path": "output/full_test/audio/8-01.mp3",
+      "duration": 4290000
+    },
+    {
+      "id": "9329859f-b4be-4be5-b8c0-fd380735914a",
+      "type": "video",
+      "path": "output/full_test/videos/8-02_mock.mp4",
+      "duration": 5000000
+    },
+    {
+      "id": "4ba122c3-6b21-4a34-85d8-ef9f4a6e6220",
+      "type": "audio",
+      "path": "output/full_test/audio/8-02.mp3",
+      "duration": 4290000
+    },
+    {
+      "id": "0091e73b-cce6-4129-ab8e-1e38785c71a4",
+      "type": "video",
+      "path": "output/full_test/videos/8-03_mock.mp4",
+      "duration": 5000000
+    },
+    {
+      "id": "4f8834e2-9baa-4997-ae92-d095cd42fd68",
+      "type": "audio",
+      "path": "output/full_test/audio/8-03.mp3",
+      "duration": 4290000
+    },
+    {
+      "id": "42386064-1207-499d-bfba-a137fc1c04d9",
+      "type": "video",
+      "path": "output/full_test/videos/8-04_mock.mp4",
+      "duration": 5000000
+    },
+    {
+      "id": "2ab51cb2-e54b-421b-aa14-b5a1d6549d73",
+      "type": "audio",
+      "path": "output/full_test/audio/8-04.mp3",
+      "duration": 4290000
+    }
+  ]
+}

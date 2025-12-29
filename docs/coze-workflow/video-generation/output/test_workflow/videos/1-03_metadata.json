@@ -1,0 +1,9 @@
+{
+  "shot_id": "1-03",
+  "video_url": "mock://video/1-03_duration_10s.mp4",
+  "image_url": "https://via.placeholder.com/1920x1080/4A90A4/ffffff?text=Shot+1-03",
+  "video_prompt": "镜头跟随孩子们奔跑，笑声回荡",
+  "duration": 10,
+  "model": "mock",
+  "generated_at": "2025-12-29T01:41:32.492370"
+}
